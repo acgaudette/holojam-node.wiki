@@ -33,11 +33,11 @@ _Note: specifying an IP here is irrelevant as packets are received via multicast
 Packets are routed through the Holojam network either as _updates_ or _events_. An update is essentially an array of "flakes"--generic Holojam objects.
 An event only has one flake. A _notification_ is an abstraction over an event, which contains just a label (string).
 
-Creating flakes in javascript is as simple as filling out (or not) their optional array parameters. See below for examples.
+Creating flakes in javascript is as simple as filling out (or not) their optional array parameters. See code examples below for dealing with flakes.
 
 Once you have an array of flakes (or single flake, in the case of an event), pass it to `BuildUpdate(scope,flakes)`, `BuildEvent(scope,flake)`, or `BuildNotification(scope,label)`. The `scope` argument is a namespace for your data.
 
-The build functions return an object which you can then pass in to `Send(json)` or `SendToWeb(json)`.
+The build functions return an object which you can then pass in to `Send(nugget)` or `SendToWeb(nugget)`.
 
 ## Example
 
